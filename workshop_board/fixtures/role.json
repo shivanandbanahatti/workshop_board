@@ -1,0 +1,28 @@
+[
+ {
+  "desk_access": 1,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Role",
+  "home_page": null,
+  "is_custom": 1,
+  "modified": "2026-05-21 12:00:00.000000",
+  "name": "Workshop Board User",
+  "restrict_to_domain": null,
+  "role_name": "Workshop Board User",
+  "two_factor_auth": 0
+ },
+ {
+  "desk_access": 1,
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Role",
+  "home_page": null,
+  "is_custom": 1,
+  "modified": "2026-05-21 12:00:00.000000",
+  "name": "Workshop Board Manager",
+  "restrict_to_domain": null,
+  "role_name": "Workshop Board Manager",
+  "two_factor_auth": 0
+ }
+]

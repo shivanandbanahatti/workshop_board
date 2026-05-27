@@ -1,0 +1,14 @@
+{
+	"name": "workshop_board",
+	"version": "0.1.0",
+	"private": true,
+	"description": "Excalidraw workshop boards for Frappe / ERPNext (desk assets only)",
+	"scripts": {
+		"install-deps": "yarn install"
+	},
+	"dependencies": {
+		"@excalidraw/excalidraw": "0.17.6",
+		"react": "18.3.1",
+		"react-dom": "18.3.1"
+	}
+}

@@ -1,0 +1,52 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"hdr1\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Workshop Boards</b></span>\",\"col\":12}},{\"id\":\"sp1\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"sc0\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"New Board\",\"col\":4}},{\"id\":\"sc1\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Workshop Board List\",\"col\":4}},{\"id\":\"sc2\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Open Editor\",\"col\":4}},{\"id\":\"sc3\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Settings\",\"col\":4}}]",
+ "creation": "2026-05-21 12:00:00.000000",
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "edit",
+ "indicator_color": "blue",
+ "is_hidden": 0,
+ "label": "Workshop Boards",
+ "links": [],
+ "modified": "2026-05-21 12:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Workshop Board",
+ "name": "Workshop Boards",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 40,
+ "shortcuts": [
+  {
+   "color": "Green",
+   "label": "New Board",
+   "link_to": "wb-editor",
+   "type": "Page"
+  },
+  {
+   "color": "Blue",
+   "doc_view": "List",
+   "label": "Workshop Board List",
+   "link_to": "Workshop Board",
+   "type": "DocType"
+  },
+  {
+   "color": "Orange",
+   "label": "Open Editor",
+   "link_to": "wb-editor",
+   "type": "Page"
+  },
+  {
+   "color": "Grey",
+   "label": "Settings",
+   "link_to": "Workshop Board Settings",
+   "type": "DocType"
+  }
+ ],
+ "title": "Workshop Boards"
+}

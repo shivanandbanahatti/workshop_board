@@ -1,0 +1,25 @@
+/* Editor page layout */
+.page-container[data-page-route="wb-editor"] .layout-main-section {
+	padding: 0;
+	overflow: hidden;
+}
+
+.workshop-board-excalidraw-root {
+	width: 100%;
+	height: calc(100vh - var(--navbar-height, 60px) - 52px);
+	min-height: 480px;
+	position: relative;
+}
+
+.workshop-board-excalidraw-root > div {
+	height: 100%;
+	width: 100%;
+}
+
+.workshop-board-excalidraw-root .excalidraw {
+	height: 100% !important;
+}
+
+.workshop-board-excalidraw-root .excalidraw .layer-ui__wrapper {
+	z-index: 5;
+}

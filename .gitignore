@@ -1,0 +1,13 @@
+.DS_Store
+*.pyc
+__pycache__/
+*.egg-info
+*.swp
+.vscode/
+.idea/
+
+node_modules/
+yarn-error.log
+
+# Built assets (regenerate with `bench build --app workshop_board`)
+workshop_board/public/dist/
